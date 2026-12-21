@@ -34,7 +34,7 @@ natsort==8.4.0
 networkx==3.6.1
 nibabel==5.4.2
 numba==0.65.1
-numcodecs==0.16.5
+numcodecs==0.16.6
 numpy==2.4.6
 packaging==26.2
 pandas==2.3.3
